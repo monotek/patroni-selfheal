@@ -1,4 +1,4 @@
-FROM curlimages/curl:8.23.0
+FROM curlimages/curl:8.24.0
 
 USER root
 # hadolint ignore=DL3018
