@@ -1,3 +1,6 @@
+# deprecated: Postgres operator 2.0 supports a livenessProbe per cluster, so the Patroni self-heal sidecar is no longer needed.
+
+
 # patroni self heal
 
 Checks patroni status and if state is "start failed" deletes the pod so it can recover on restart.
